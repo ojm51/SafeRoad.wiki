@@ -15,12 +15,13 @@ SafeRoad is an application that detects user's abnormal behavior using sensors o
 
 
 #### 👮 Easy report without specific movement
-  - By continuously analyzing the user's behavior in the background
+  - By continuously analyzing the user's behavior in the background.
   - The app automatically reports when abnormal behavior is detected.  
 
 
 #### 📍 Mark the nearby police station
-  - By using Google Map API to mark nearby police stations.   
-
-
-**For more information check other pages!**
+  - By using Google Map API to mark nearby police stations.  
+ 
+ ***  
+ 
+ **For more information please check our Wiki page!**
