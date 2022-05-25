@@ -1,5 +1,5 @@
 # Motivation
-<img width="60%" src="https://user-images.githubusercontent.com/51373392/170241657-4ccb774c-db74-48e9-9e01-85645ce3560d.png"/>
+<img width="70%" src="https://user-images.githubusercontent.com/51373392/170241657-4ccb774c-db74-48e9-9e01-85645ce3560d.png"/>
 
 * The crime rate in Korea has more than doubled over the past 30 years. 
 * There are various apps on the market that can help user deal with emergencies, but there are common drawbacks. 
@@ -10,7 +10,7 @@
 * Therefore, our team came up with an app called **'SafeRoad'** because we felt the need for an app that can be reported even in an emergency without performing any specific action.
 
 # Functions
-<img width="60%" src="https://user-images.githubusercontent.com/51373392/170240655-7a006172-8892-41ae-ab41-da90bf782c3b.png"/>
+<img width="70%" src="https://user-images.githubusercontent.com/51373392/170240655-7a006172-8892-41ae-ab41-da90bf782c3b.png"/>
 
 ### ⚠️ Detect abnormal behavior
 * By using the gyro sensor and acceleration sensor of the smartphone.
