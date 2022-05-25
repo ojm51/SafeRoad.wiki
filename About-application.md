@@ -1,4 +1,6 @@
 # Motivation
+<img width="60%" src="https://user-images.githubusercontent.com/51373392/170241657-4ccb774c-db74-48e9-9e01-85645ce3560d.png"/>
+
 * The crime rate in Korea has more than doubled over the past 30 years. 
 * There are various apps on the market that can help user deal with emergencies, but there are common drawbacks. 
     1. If user cannot use his hand or other parts due to oppression, it is impossible to manipulate the button or touch the screen.
@@ -8,6 +10,8 @@
 * Therefore, our team came up with an app called **'SafeRoad'** because we felt the need for an app that can be reported even in an emergency without performing any specific action.
 
 # Functions
+<img width="60%" src="https://user-images.githubusercontent.com/51373392/170240655-7a006172-8892-41ae-ab41-da90bf782c3b.png"/>
+
 ### ⚠️ Detect abnormal behavior
 * By using the gyro sensor and acceleration sensor of the smartphone.
 ### 👮 Easy report without specific movement
@@ -15,3 +19,5 @@
 * The app automatically reports when abnormal behavior is detected.
 ### 📍 Mark the nearby police station
 * By using Google Map API to mark nearby police stations.
+
+# Demo video
