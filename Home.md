@@ -9,19 +9,18 @@
 SafeRoad is an application that detects user's abnormal behavior using sensors on the smartphone.  
 
 
-# Functions of SafeRoad
-#### ⚠️ Detect abnormal behavior
-  - By using the gyro sensor and acceleration sensor of the smartphone.  
-
-
-#### 👮 Easy report without specific movement
-  - By continuously analyzing the user's behavior in the background.
-  - The app automatically reports when abnormal behavior is detected.  
-
-
-#### 📍 Mark the nearby police station
-  - By using Google Map API to mark nearby police stations.  
+# Contents
+### :house:[Home](https://github.com/ojm51/GraduationProject/wiki/Home)
+* Welcoming page
+### :iphone:[About application](https://github.com/ojm51/GraduationProject/wiki/Application)
+* Motivation, functions and demo video
+### :bar_chart:[Data & Model](https://github.com/ojm51/GraduationProject/wiki/DataModel)
+* Information about the data and model used in behavior detection
+### :computer:[Sample code](https://github.com/ojm51/GraduationProject/wiki/Code)
+* @#$%
+### :speech_balloon:[Appendix](https://github.com/ojm51/GraduationProject/wiki/Appendix) 
+* Contributor information, presentation video and references
  
  ***  
  
- **For more information please check our Wiki page!**
+ **For more information please check other Wiki pages!**
