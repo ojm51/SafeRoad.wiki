@@ -3,11 +3,12 @@
 
 * The crime rate in Korea has more than doubled over the past 30 years. 
 * There are various apps on the market that can help user deal with emergencies, but there are common drawbacks. 
-    1. If user cannot use his hand or other parts due to oppression, it is impossible to manipulate the button or touch the screen.
-    2. Even with features such as voice recognition and shaking sensors, the recognition rate is very low.
-    3. There are other problems such as poor location recognition or requiring a connection with a guardian in advance.
+    - If user cannot use his hand or other parts due to oppression, it is impossible to manipulate the button or touch the screen.
+    - Even with features such as voice recognition and shaking sensors, the recognition rate is very low.
+    - There are other problems such as poor location recognition or requiring a connection with a guardian in advance.
 
-* Therefore, our team came up with an app called **'SafeRoad'** because we felt the need for an app that can be reported even in an emergency without performing any specific action.
+* Our team felt the need for an app that can be reported even in an emergency situation without performing any specific action.
+* Therefore, we came up with an app called **'SafeRoad'**.
 
 # Functions
 <img width="70%" src="https://user-images.githubusercontent.com/51373392/170240655-7a006172-8892-41ae-ab41-da90bf782c3b.png"/>
