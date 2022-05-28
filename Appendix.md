@@ -2,7 +2,7 @@
 * Prof. Youngmin Oh (School of Computing, Division of AI)  
     > youngminoh@gachon.ac.kr
 # Members
-* ChangHun Kang 
+* Changhun Kang 
     > chkangsc@gmail.com
 * Donghun Lee 
     > ldh02091877@gmail.com
