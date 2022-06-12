@@ -1,4 +1,3 @@
-# Sample Codes
 Sample codes that used in the project
 ## Setting Thresholds
 
