@@ -22,3 +22,6 @@
 * By using Google Map API to mark nearby police stations.
 
 # Demo video
+Please click the image to watch demo video.
+
+[<img width="35%" src="https://user-images.githubusercontent.com/51373392/173221677-61def582-00d9-440a-9fae-9fbed7f83cda.png"/>](https://youtu.be/A03MYqSFPww)
