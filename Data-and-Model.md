@@ -20,6 +20,7 @@ Data size: 200000, Data features: 6
 ![image](https://user-images.githubusercontent.com/76027422/173227856-97f83358-35c1-46ae-b6ef-b60c7894f948.png)
 
 # Model
+## Features
 ### 1. Anomaly Detection
 * Using classification -> frequency of abnormal behavior is very low and there are too many situations
 * Using normal data, find abnormal patterns
