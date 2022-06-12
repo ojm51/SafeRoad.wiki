@@ -35,9 +35,8 @@ for i in range(6):
 
 ## Navigation Bar of Application
 
-### 
+### 🔁Change the screen by navigation bar
 ```` java
-
 class TabSelected implements NavigationBarView.OnItemSelectedListener {
     @SuppressLint("NonConstantResourceId")
     @Override
@@ -77,4 +76,4 @@ class TabSelected implements NavigationBarView.OnItemSelectedListener {
         return false;
     }
 }
-```
+```` 
