@@ -1,4 +1,3 @@
-Sample codes that used in the project
 # Setting Thresholds at Training model
 
 ### 🧮Predict test data with trained model
