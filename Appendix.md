@@ -11,5 +11,3 @@
 # URL
 * [YouTube]()
 * [Slack](https://app.slack.com/client/T0214KWVCLE/C02274M92P2)
-# Reference
-* []()
