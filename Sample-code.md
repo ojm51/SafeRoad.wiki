@@ -1,14 +1,14 @@
 Sample codes that used in the project
 ## Setting Thresholds
 
-### Predict test data with trained model
+### 🧮Predict test data with trained model
 ```` python
 prediction = model.predict(x_test_40)
 
 #Calculate mean squared error
 mse = np.mean(np.power(x_test_40 - prediction, 2), axis=1)
 ````
-### Set thresholds by each sensors
+### 📊Set thresholds by each sensors
 ```` python
 thresholds = []
 for i in range(6):
