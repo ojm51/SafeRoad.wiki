@@ -17,7 +17,7 @@ SafeRoad is an application that detects user's abnormal behavior using sensors o
 ### :bar_chart:[Data & Model](https://github.com/ojm51/GraduationProject/wiki/Data-and-Model)
 > Information about the data and model used in behavior detection
 ### :computer:[Sample code](https://github.com/ojm51/GraduationProject/wiki/Sample-code)
-> @#$%
+> Sample codes that used in the project
 ### :speech_balloon:[Appendix](https://github.com/ojm51/GraduationProject/wiki/Appendix) 
 > Contributor information, presentation video and references
  
