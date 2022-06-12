@@ -13,6 +13,7 @@ mse = np.mean(np.power(x_test_40 - prediction, 2), axis=1)
 ```` python
 thresholds = []
 for i in range(6):
+    #Slice the mse and reshape to 1st Dimension
     curr_mse = mse[0:, i:i+1]
     curr_mse = curr_mse.reshape(x_test_40.shape[0])
 
@@ -22,6 +23,7 @@ for i in range(6):
                                                    error_df['Reconstruction_error'])
     best_cnt = abs(pre-rec)
 
+    #Set best threshold
     ths_fixed = ths[np.argmin(best_cnt)]
     thresholds.append(ths_fixed)
     
