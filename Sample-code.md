@@ -78,15 +78,17 @@ class TabSelected implements NavigationBarView.OnItemSelectedListener {
 ```` 
 
 # Abnormal behavior detection in application
-### Compare sensor data with thresholds
+### ⚖Compare sensor data with thresholds
 ```` java
-try {
+//predict the output with the sensor value
+try { 
     Interpreter tflite = getTfliteInterpreter("tensorModel_220611.tflite");
     tflite.run(input, output);
 }
 catch (Exception e){
 }
 
+//calculate mean squared error with output
 float[] total = new float[]{(float)0.0,(float)0.0,(float)0.0,(float)0.0,(float)0.0,(float)0.0};
 for(int i=0; i<40; i++){
     for(int j=0; j<6; j++){
@@ -105,10 +107,13 @@ for(int i=0; i<6; i++){
     thresval=thresval+thres[i];
 }
 
+//if the average of the sensor value is higher than the threshold average
+//The abnoral becomes true
 if(totalval/6 > thresval/6){ //threshold
     is_anormal = true;
 }
 
+//If abnormal is true and dialog is not showing, send message.
 if (is_anormal) {
     if (!dialog.isShowing()) {
         sensoron=0;
