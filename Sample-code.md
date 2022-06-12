@@ -1,5 +1,5 @@
 Sample codes that used in the project
-## Setting Thresholds at Training model
+# Setting Thresholds at Training model
 
 ### 🧮Predict test data with trained model
 ```` python
@@ -33,7 +33,7 @@ for i in range(6):
 ![thresholds](https://user-images.githubusercontent.com/76027422/173220689-6463f09a-181d-48a7-bb33-6d2e373928bc.png)
 
 
-## Navigation Bar of Application
+# Navigation Bar of Application
 
 ### 🔁Change the screen by navigation bar
 ```` java
