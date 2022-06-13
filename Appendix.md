@@ -9,5 +9,5 @@
 * Jeongmin Oh 
     > ojm5155@gmail.com
 # URL
-* [YouTube]()
+* [YouTube](https://youtu.be/o1plfO11QII)
 * [Slack](https://app.slack.com/client/T0214KWVCLE/C02274M92P2)
