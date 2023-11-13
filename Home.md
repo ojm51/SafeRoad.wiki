@@ -23,4 +23,4 @@ SafeRoad is an application that detects user's abnormal behavior using sensors o
  
  ***  
  
- **For more information please check other Wiki pages!**
+ **For more information please check other [Wiki pages](https://github.com/ojm51/GraduationProject/wiki)!**
